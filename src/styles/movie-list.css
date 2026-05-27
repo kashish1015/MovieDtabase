@@ -1,0 +1,7 @@
+.movie-list {
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    /* flex-direction would be row by default */
+    background-color: #243240;
+}
